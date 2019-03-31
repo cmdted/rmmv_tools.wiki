@@ -1,0 +1,4 @@
+
+Welcome to the rmmv_tools wiki!
+
+The easiest place to start is probably at the [[https://github.com/cmdted/rmmv_tools/wiki/Setup][Setup]] page.
