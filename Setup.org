@@ -6,25 +6,6 @@ using RMMV.
 
 * Git
 
-** Basic account setup
-
-If you are working on RMMV as a hobby and want to keep your git
-account for other projects separate from your work on RMMV, you may be
-interested in [[https://medium.freecodecamp.org/manage-multiple-github-accounts-the-ssh-way-2dadc30ccaca][this article on github accounts]].
-
-Personally, I also find it helpful to have an alias set so that I can
-type =gitmeCmdtEd= on the shell inside a git repo to configure things:
-#+BEGIN_SRC sh
-alias gitmeCmdtEd="git config user.email cmdted@users.noreply.github.com && \
-  git config user.name cmdted && git config github.user cmdted"
-#+END_SRC
-
-Notice in the above that I am setting my email to
-=cmdted@users.noreply.github.com=. This is because github gives you an
-option to hide your private email and route communications through
-github. Personally, I find this helpful in organizing my mountain of
-emails. As always, your mileage may vary.
-
 ** Getting sane diffs
 
 RMMV has a number of JSON files (e.g., =js/plugins.js=,
@@ -44,4 +25,25 @@ diff in git.  This script will transform your json files into a more
 readable format. Note that RMMV will read and rewrite these in its own
 compact format so you will basically always be running cleanRMMV.js
 after you close RMMV and before you interact with git.
+
+
+** Basic account setup
+
+If you are working on RMMV as a hobby and want to keep your git
+account for other projects separate from your work on RMMV, you may be
+interested in [[https://medium.freecodecamp.org/manage-multiple-github-accounts-the-ssh-way-2dadc30ccaca][this article on github accounts]].
+
+Personally, I also find it helpful to have an alias set so that I can
+type =gitmeCmdtEd= on the shell inside a git repo to configure things:
+#+BEGIN_SRC sh
+alias gitmeCmdtEd="git config user.email cmdted@users.noreply.github.com && \
+  git config user.name cmdted && git config github.user cmdted"
+#+END_SRC
+
+Notice in the above that I am setting my email to
+=cmdted@users.noreply.github.com=. This is because github gives you an
+option to hide your private email and route communications through
+github. Personally, I find this helpful in organizing my mountain of
+emails. As always, your mileage may vary.
+
 
