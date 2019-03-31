@@ -19,3 +19,9 @@ alias gitmeCmdtEd="git config user.email cmdted@users.noreply.github.com && \
   git config user.name cmdted && git config github.user cmdted"
 #+END_SRC
 
+Notice in the above that I am setting my email to
+`cmdted@users.noreply.github.com`. This is because github gives you an
+option to hide your private email and route communications through
+github. Personally, I find this helpful in organizing my mountain of
+emails. As always, your mileage may vary.
+
