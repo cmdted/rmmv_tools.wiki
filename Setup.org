@@ -3,3 +3,19 @@
 
 This article talks about various ways to setup your environment for
 using RMMV.
+
+* Git
+
+** basic account setup
+
+If you are working on RMMV as a hobby and want to keep your git
+account for other projects separate from your work on RMMV, you may be
+interested in [[https://medium.freecodecamp.org/manage-multiple-github-accounts-the-ssh-way-2dadc30ccaca][this article on github accounts]].
+
+Personally, I also find it helpful to have an alias set so that I can
+type `gitmeCmdtEd` on the shell inside a git repo to configure things:
+#+BEGIN_SRC sh
+alias gitmeCmdtEd="git config user.email cmdted@users.noreply.github.com && \
+  git config user.name cmdted && git config github.user cmdted"
+#+END_SRC
+
